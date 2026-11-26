@@ -83,9 +83,9 @@ public:
         }
         size_=new_size;
     }
-    size_type size() const noexcept {return size_;}
-    size_type capacity() const noexcept {return capacity_;}
-    bool empty() const noexcept {return size_ == 0;}
+    size_type size() const {return size_;}
+    size_type capacity() const {return capacity_;}
+    bool empty() const {return size_ == 0;}
 
     reference operator[](size_type i) {return data_[i];}
     const_reference operator[](size_type i) const {return data_[i];}

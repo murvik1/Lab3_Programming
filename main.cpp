@@ -5,6 +5,14 @@
 
 
 
+struct A {
+    A(int c) : c_(c) {}
+    int c_;
+private:
+    A() = default;
+};
+
+
 // Печать вектора через итераторы
 void print(const Vector<int>& v) {
     std::cout << "[ ";
@@ -19,8 +27,10 @@ void printTimesTen(int x) {
     std::cout << x * 10 << " ";
 }
 
+
 int main() {
     
+
     // Создание вектора и добавление элементов
     std::cout << "1. push_back\n";
     Vector<int> v;
@@ -129,6 +139,7 @@ int main() {
     // Vector<bool> vb;
     // Vector<char> vc;
     // Vector<std::string> vs;
+
 
     return 0;
 }
